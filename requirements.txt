@@ -1,0 +1,9 @@
+flask
+gunicorn
+opencv-contrib-python-headless
+numpy
+pandas
+openpyxl
+requests
+ultralytics
+Pillow
